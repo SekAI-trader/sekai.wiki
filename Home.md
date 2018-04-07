@@ -1,6 +1,6 @@
 # SekAI Cryptocurrency Trading Fund
 
-![](https://imgur.com/5bAYGN0)
+![](https://i.imgur.com/5bAYGN0.png)
 
 ## What Is SekAI?
 SekAI is a AI-managed cryptocurrency investment fund.
